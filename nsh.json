@@ -1,0 +1,10 @@
+{
+  "name": "Arc theme",
+  "id": "dev.atomd.plugin.theme-arc",
+  "version": "1.0.0",
+  "build": 1,
+  "entry": "App.tsx",
+  "capabilities": {
+    "host": []
+  }
+}

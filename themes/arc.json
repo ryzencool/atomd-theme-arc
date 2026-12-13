@@ -1,0 +1,42 @@
+{
+  "atomdTheme": 2,
+  "cssVars": {
+    "theme": {
+      "surface-sidebar": "transparent",
+      "seam-sidebar": "transparent",
+      "seam-tabbar": "transparent",
+      "seam-split": "transparent",
+      "tab-place": "window",
+      "page-inset": "8px",
+      "page-radius": "10px",
+      "pane-gap": "8px",
+      "pane-radius": "10px",
+      "shadow-page": "0 1px 3px 0 color-mix(in srgb, var(--popover-shadow) 12%, transparent), 0 6px 20px -8px color-mix(in srgb, var(--popover-shadow) 18%, transparent)",
+      "tab-height": "30px",
+      "tab-radius": "9px",
+      "radius": "0.625rem"
+    },
+    "light": {
+      "background": "#ffffff",
+      "foreground": "#1f1a2e",
+      "primary": "#7c5cff",
+      "border": "#ebe7f5",
+      "surface-window": "#e6dff7",
+      "page-edge": "color-mix(in srgb, #000000 7%, transparent)",
+      "sidebar-selected": "color-mix(in srgb, #ffffff 70%, transparent)",
+      "sidebar-accent": "color-mix(in srgb, #ffffff 40%, transparent)",
+      "tab-active": "color-mix(in srgb, var(--primary) 10%, transparent)"
+    },
+    "dark": {
+      "background": "#1c1a24",
+      "foreground": "#eeeaf8",
+      "primary": "#9b85ff",
+      "border": "#2e2a3a",
+      "surface-window": "#2b2340",
+      "page-edge": "color-mix(in srgb, #ffffff 8%, transparent)",
+      "sidebar-selected": "color-mix(in srgb, #ffffff 14%, transparent)",
+      "sidebar-accent": "color-mix(in srgb, #ffffff 7%, transparent)",
+      "tab-active": "color-mix(in srgb, var(--primary) 20%, transparent)"
+    }
+  }
+}

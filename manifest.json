@@ -1,0 +1,20 @@
+{
+  "id": "theme-arc",
+  "name": "Arc theme",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.7.0",
+  "description": "Arc-style: a tinted violet window with the page and panes as rounded cards floating on it.",
+  "author": "atomd",
+  "api": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "arc",
+        "name": "Arc",
+        "path": "themes/arc.json"
+      }
+    ]
+  },
+  "icon": "icon.svg",
+  "repo": "ryzencool/atomd-theme-arc"
+}
