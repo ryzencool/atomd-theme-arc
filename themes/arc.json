@@ -2,6 +2,7 @@
   "atomdTheme": 2,
   "cssVars": {
     "theme": {
+      "window-material": "sidebar",
       "surface-sidebar": "transparent",
       "seam-sidebar": "transparent",
       "seam-tabbar": "transparent",
@@ -21,7 +22,7 @@
       "foreground": "#1f1a2e",
       "primary": "#7c5cff",
       "border": "#ebe7f5",
-      "surface-window": "#e6dff7",
+      "surface-window": "color-mix(in srgb, #e6dff7 60%, transparent)",
       "page-edge": "color-mix(in srgb, #000000 7%, transparent)",
       "sidebar-selected": "color-mix(in srgb, #ffffff 70%, transparent)",
       "sidebar-accent": "color-mix(in srgb, #ffffff 40%, transparent)",
@@ -32,11 +33,11 @@
       "foreground": "#eeeaf8",
       "primary": "#9b85ff",
       "border": "#2e2a3a",
-      "surface-window": "#2b2340",
+      "surface-window": "color-mix(in srgb, #2b2340 65%, transparent)",
       "page-edge": "color-mix(in srgb, #ffffff 8%, transparent)",
       "sidebar-selected": "color-mix(in srgb, #ffffff 14%, transparent)",
       "sidebar-accent": "color-mix(in srgb, #ffffff 7%, transparent)",
-      "tab-active": "color-mix(in srgb, var(--primary) 20%, transparent)"
+      "tab-active": "color-mix(in srgb, var(--primary) 36%, transparent)"
     }
   }
 }

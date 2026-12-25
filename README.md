@@ -1,6 +1,8 @@
 # Arc for atomd
 
-Arc-style: a tinted violet window with the page and panes as rounded cards floating on it.
+[简体中文](README.zh-CN.md)
+
+Arc-style: a frosted violet window with the page and panes as rounded cards floating on it.
 
 ![Arc, light](previews/light.png)
 

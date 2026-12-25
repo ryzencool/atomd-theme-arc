@@ -1,9 +1,17 @@
 {
   "id": "theme-arc",
-  "name": "Arc theme",
-  "version": "1.0.0",
+  "name": {
+    "en": "Arc theme",
+    "zh-CN": "Arc 主题",
+    "zh-TW": "Arc 主題"
+  },
+  "version": "1.1.0",
   "minAtomdVersion": "1.7.0",
-  "description": "Arc-style: a tinted violet window with the page and panes as rounded cards floating on it.",
+  "description": {
+    "en": "Arc-style: a frosted violet window with the page and panes as rounded cards floating on it.",
+    "zh-CN": "Arc 风格：紫色磨砂窗口，页面和面板是浮在上面的圆角卡片。",
+    "zh-TW": "Arc 風格：紫色磨砂視窗，頁面和面板是浮在上面的圓角卡片。"
+  },
   "author": "atomd",
   "api": 1,
   "contributes": {
